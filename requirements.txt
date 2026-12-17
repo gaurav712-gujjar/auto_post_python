@@ -1,0 +1,5 @@
+groq
+requests
+python-dotenv
+edge-tts 
+imageio-ffmpeg

@@ -1,0 +1,23 @@
+[project]
+name = "auto-post-python"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "gaurav712-gujjar", email = "gujjargaurav712@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "edge-tts>=7.4.2",
+    "groq>=1.7.0",
+    "imageio-ffmpeg>=0.8.2",
+    "python-dotenv>=1.2.4",
+    "requests>=2.34.2",
+]
+
+[project.scripts]
+auto-post-python = "auto_post_python:main"
+
+[build-system]
+requires = ["uv_build>=0.12.16,<0.13.0"]
+build-backend = "uv_build"
