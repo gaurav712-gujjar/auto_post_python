@@ -1,3 +1,0 @@
-1
-00:00:00,000 --> 00:01:00,000
-Jaise aap Google par sawal poochte hain aur jawab milte hain.

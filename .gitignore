@@ -9,3 +9,10 @@ wheels/
 # Virtual environments
 .venv
 .env
+
+.env
+output/
+downloads/
+flow_profile/
+flow_error.png
+flow_*.png
